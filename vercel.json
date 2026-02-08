@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd digital-care-home-website && npm run build",
+  "devCommand": "cd digital-care-home-website && npm run dev",
+  "installCommand": "cd digital-care-home-website && npm install",
+  "framework": "nextjs"
+}
